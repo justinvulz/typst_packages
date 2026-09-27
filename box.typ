@@ -21,7 +21,7 @@
   "id1",
   "Property",
   // fill: rgb("e8f8e8"),
-  base_level:2,
+  base_level:1,
   padding: (y: 0em)
 ).with(
   inset: 0em
