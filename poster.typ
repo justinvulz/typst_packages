@@ -59,7 +59,7 @@
   )
 
 
-  set text(size:body_font_size)
+  set text(size:body_font_size, font: ("Libertinus Serif","Source Han Sans"))
   set par(spacing: 1em)
   show stack: set block(spacing: 1em)
   show grid: set block(spacing: 1em)

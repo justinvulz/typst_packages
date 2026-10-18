@@ -122,6 +122,7 @@
   title-full:none,
   author-full:none,
   size:21pt,
+  extr_conf:none,
   doc
 ) = {
   show: university-theme.with(
@@ -150,8 +151,9 @@
       show: math-ref
       show: thmrules
       set heading(numbering: numbly("{1}.", default: "1.1"))
-      set text(size: size)
+      set text(size: size, font: ("Libertinus Serif","Source Han Sans"))
       set par(spacing: 1em)
+      show: extr_conf 
       body
     }),
     // `---` stays an em dash; it does not divide slides

@@ -13,12 +13,12 @@
 )
 
 #let textb(it) = [
-  #set text(font: ("New Computer Modern","DFKai-SB"))
+  #set text(font: ("New Computer Modern","Source Han Sans"))
   #text(weight: "bold")[#it]
 ]
 
 #let textr(it) = [
-  #set text(font: ("New Computer Modern","DFKai-SB"))
+  #set text(font: ("New Computer Modern","Source Han Sans"))
   #it
 ]
 
