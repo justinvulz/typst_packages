@@ -44,8 +44,8 @@
 }
 
 #let conf(
-  title,
-  author,
+  title: "title",
+  author: "author",
   advisor: none,
   logo_left: none,
   logo_right: none,
